@@ -1,0 +1,9 @@
+# Example commands (run from the project root)
+python3 -m mdoutline toc examples/sample.md
+python3 -m mdoutline toc --numbered examples/sample.md
+python3 -m mdoutline tree examples/sample.md
+python3 -m mdoutline lint examples/sample.md
+python3 -m mdoutline lint --json examples/broken.md
+python3 -m mdoutline stats examples/sample.md
+python3 -m mdoutline stats --json examples/sample.md
+cat examples/sample.md | python3 -m mdoutline toc
